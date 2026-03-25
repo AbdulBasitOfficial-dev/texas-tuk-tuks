@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "cars-and-parts-woocommerce"
+  },
+  "targets": {
+    "cars-and-parts-woocommerce": {
+      "hosting": {
+        "app": [
+          "carts-and-parts"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
